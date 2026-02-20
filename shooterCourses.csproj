@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DB78485B-6FA8-4A97-B80D-756B4227D653}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>shooterCourses</RootNamespace>
+    <AssemblyName>shooterCourses</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Certificate.cs" />
+    <Compile Include="CourseToChoose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CourseToChoose.Designer.cs">
+      <DependentUpon>CourseToChoose.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomersToAlert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomersToAlert.Designer.cs">
+      <DependentUpon>CustomersToAlert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewCustomer.Designer.cs">
+      <DependentUpon>NewCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewWorker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewWorker.Designer.cs">
+      <DependentUpon>NewWorker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Syllabus.cs" />
+    <Compile Include="Employee.cs" />
+    <Compile Include="AfterEntry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AfterEntry.Designer.cs">
+      <DependentUpon>AfterEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Course.cs" />
+    <Compile Include="CourseTemplate.cs" />
+    <Compile Include="EmployeeList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeeList.Designer.cs">
+      <DependentUpon>EmployeeList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalEnums.cs" />
+    <Compile Include="LISTCOURSE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LISTCOURSE.Designer.cs">
+      <DependentUpon>LISTCOURSE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LISTCUSTOMER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LISTCUSTOMER.Designer.cs">
+      <DependentUpon>LISTCUSTOMER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Registration.cs" />
+    <Compile Include="RetentionAlert.cs" />
+    <Compile Include="ShootingRange.cs" />
+    <Compile Include="SQL_CON.cs" />
+    <Compile Include="OpenCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OpenCourse.Designer.cs">
+      <DependentUpon>OpenCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AfterEntry.resx">
+      <DependentUpon>AfterEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CourseToChoose.resx">
+      <DependentUpon>CourseToChoose.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomersToAlert.resx">
+      <DependentUpon>CustomersToAlert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeList.resx">
+      <DependentUpon>EmployeeList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LISTCOURSE.resx">
+      <DependentUpon>LISTCOURSE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LISTCUSTOMER.resx">
+      <DependentUpon>LISTCUSTOMER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewCustomer.resx">
+      <DependentUpon>NewCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewWorker.resx">
+      <DependentUpon>NewWorker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenCourse.resx">
+      <DependentUpon>OpenCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include=".editorconfig" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
